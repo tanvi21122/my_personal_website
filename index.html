@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A playful activity picker for whatever kind of day you're having.">
+  <title>What to Do? | Find your next thing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell" id="top">
+    <header class="app-header">
+      <a class="brand" href="#top"><span class="brand-mark">?</span><span>What to Do</span></a>
+      <span class="header-note">Your tiny adventure desk</span>
+    </header>
+
+    <section class="picker" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="spark">✦</span> A little nudge toward fun</p>
+        <h1 id="page-title">What should<br><em>we do?</em></h1>
+        <p class="intro-text">Tell us the vibe. We’ll find something that fits right now.</p>
+        <div class="progress-wrap" aria-label="Question progress">
+          <div class="progress-track"><span id="progress-bar"></span></div>
+          <span id="progress-label">Question 1 of 6</span>
+        </div>
+      </div>
+
+      <div class="question-card" id="question-card">
+        <div class="question-card-top"><span id="question-kicker">First things first</span><span id="question-number">01</span></div>
+        <h2 id="question-title">How many people are you with?</h2>
+        <div class="answer-grid" id="answer-grid"></div>
+        <p class="tap-hint">Pick one to keep going <span aria-hidden="true">→</span></p>
+      </div>
+    </section>
+
+    <section class="result-section" id="results" aria-live="polite" hidden>
+      <div class="result-heading">
+        <p class="eyebrow"><span class="spark">✦</span> Your next move</p>
+        <h2>Here’s a good<br><em>place to start.</em></h2>
+        <p id="result-summary"></p>
+      </div>
+      <div class="suggestion-grid" id="suggestion-grid"></div>
+      <button class="try-again" id="try-again" type="button"><span aria-hidden="true">↻</span> Try again</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
